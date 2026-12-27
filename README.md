@@ -36,7 +36,7 @@
 
 - For **Silkroad-R (iSRO-R)** history use: **www.joymax.com/silkroad-r/** 
   - Open BETA test on 20.12.2011.<sup><a id="cite109"></a>[[109]](#ref109), <a id="cite277"></a>[[277]](#ref277)</sup>
-  - 'Open Service' launch (Grand Opening) on 18.01.2012.<sup><a id="cite310"></a>[[310]](#ref310)</sup>
+  - 'Open Service' launch (Grand Opening) on 18.01.2012.<sup><a id="cite310"></a>[[310]](#ref310), <a id="cite311"></a>[[311]](#ref311)</sup>
 
 - For **Silkroad Online Private Server (pSRO)** history use: **http://elitepvpers.com/**
 
@@ -2969,5 +2969,9 @@ Created and compiled by **Demiurgs**
 310. <a id="ref310"></a>[^](#cite310) https://mmohuts.com/news/silkroad-r-officially-launches
 
 - Wayback Machine - Internet Archive: https://web.archive.org/web/20261227202100/https://mmohuts.com/news/silkroad-r-officially-launches
+
+311. <a id="ref311"></a>[^](#cite311) https://www.mmoreviews.com/joymax-has-announced-the-launch-of-their-new-title-silkroad-r
+
+- Wayback Machine - Internet Archive: https://web.archive.org/web/20261227202745/https://www.mmoreviews.com/joymax-has-announced-the-launch-of-their-new-title-silkroad-r/
 
 [⬆ Back to Top](#references)
