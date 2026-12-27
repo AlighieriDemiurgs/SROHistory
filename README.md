@@ -11,8 +11,8 @@
 - **Silkroad Online (SRO)** in-game map locations in real life: **https://drawonamap.com/m/fvZ1y8WI** 
 
 - For **Korean Silkroad Online (kSRO)** history use: **https://kr.joymax.com/silkroad/** 
-  - First closed BETA test on 05.09.2003.
-  - Open BETA test on 30.11.2004.
+  - First closed BETA test on 05.09.2003.<sup><a id="cite2"></a>[[2]](#ref2)</sup>
+  - Open BETA test on 30.11.2004.<sup><a id="cite2"></a>[[2]](#ref2)</sup>
   - 'Open Service' launch (Grand Opening) in early 2005.
 
 - For **Chinese Silkroad Online (cSRO)** history use: **http://www.srocn.com** 
@@ -31,7 +31,8 @@
   - 'Open Service' launch (Grand Opening) in 2009.
 
 - For **Russian Silkroad Online (ruSRO)** history use: **http://silkroad.ru/**
-  - 'Open Service' launch (Grand Opening) on 26.01.2010. or 29.01.2010.<sup><a id="cite260"></a>[[260]](#ref260), <a id="cite307"></a>[[307]](#ref307)</sup>
+  - Open BETA test on 22.12.2009.<sup><a id="cite309"></a>[[309]](#ref309)</sup>
+  - 'Open Service' launch (Grand Opening) on 26.01.2010.<sup><a id="cite308"></a>[[308]](#ref308)</sup> or 29.01.2010.<sup><a id="cite260"></a>[[260]](#ref260), <a id="cite307"></a>[[307]](#ref307)</sup>
 
 - For **Silkroad-R (iSRO-R)** history use: **www.joymax.com/silkroad-r/** 
   - Open BETA test on 20.12.2011.<sup><a id="cite109"></a>[[109]](#ref109), <a id="cite277"></a>[[277]](#ref277)</sup>
@@ -2960,5 +2961,9 @@ Created and compiled by **Demiurgs**
 307. <a id="ref307"></a>[^](#cite307) https://www.gamesindustry.biz/silkroad-online-soon-to-be-online-in-russia-via-partnership-with-astrum-online-entertainment
 
 - Wayback Machine - Internet Archive: https://web.archive.org/web/20261224145108/https://www.gamesindustry.biz/silkroad-online-soon-to-be-online-in-russia-via-partnership-with-astrum-online-entertainment
+
+308. <a id="ref308"></a>[^](#cite308) https://web.archive.org/web/20130730101045/http://www.silkroad.ru/news/silkroad_online_russian_release/
+
+309. <a id="ref309"></a>[^](#cite309) https://web.archive.org/web/20130825043235/http://www.silkroad.ru/news/obt_opening/
 
 [⬆ Back to Top](#references)
