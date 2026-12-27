@@ -21,7 +21,8 @@
   - 'Open Service' launch (Grand Opening) in 2005.
 
 - For **Japanese Silkroad Online (jSRO)** history use: **http://www.silkonline.jp**
-  - 'Open Service' launch (Grand Opening) in 2005.
+  - Closed BETA test on 04.10.2005.<sup><a id="cite315"></a>[[315]](#ref315)</sup>
+  - 'Open Service' launch (Grand Opening) on 01.11.2005.<sup><a id="cite316"></a>[[316]](#ref316), <a id="cite317"></a>[[317]](#ref317)</sup>
 
 - For **Vietnamese Silkroad Online (vSRO)** history use: **http://www.conduongtolua.com.vn/**
   - 'Open Service' launch (Grand Opening) on 14.09.2006.<sup><a id="cite63"></a>[[63]](#ref63)</sup>
@@ -2980,5 +2981,11 @@ Created and compiled by **Demiurgs**
 313. <a id="ref313"></a>[^](#cite313) https://web.archive.org/web/20051202211326/http://www.srocn.com/news/hot/0929153615762.htm
 
 314. <a id="ref314"></a>[^](#cite314) https://web.archive.org/web/20060411043425/http://www.srocn.com/news/hot/0322151000145.htm
+
+315. <a id="ref315"></a>[^](#cite315) https://web.archive.org/web/20051216145759/http://www.silkonline.jp/news/news_body.asp?curpage=1&ntc_num=16
+
+316. <a id="ref316"></a>[^](#cite316) https://web.archive.org/web/20070824022923/http://www.silkonline.jp/news/news_body.asp?curpage=1&ntc_num=20
+
+317. <a id="ref317"></a>[^](#cite317) https://web.archive.org/web/20051101100411/http://www.silkonline.jp/news/news_list.asp
 
 [⬆ Back to Top](#references)
