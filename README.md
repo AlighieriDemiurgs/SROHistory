@@ -17,7 +17,7 @@
   - 'Open Service' launch (Grand Opening) in 2005.
 
 - For **Taiwanese Silkroad Online (twSRO)** history use: **http://www.sro.com.tw**
-  - 'Open Service' launch (Grand Opening) on 27.09.2005.
+  - 'Open Service' launch (Grand Opening) in 2005.
 
 - For **Japanese Silkroad Online (jSRO)** history use: **http://www.silkonline.jp**
   - 'Open Service' launch (Grand Opening) in 2005.
