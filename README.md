@@ -8,8 +8,6 @@
 - Live links were preserved via **Wayback Machine - Internet Archive**.
 
 # **ADDITIONAL INFORMATION**
-- **Silkroad Online (SRO)** in-game map locations in real life: **https://drawonamap.com/m/fvZ1y8WI** 
-
 - For **Korean Silkroad Online (kSRO)** history use: **https://kr.joymax.com/silkroad/** 
   - First closed BETA test on 05.09.2003.<sup><a id="cite2"></a>[[2]](#ref2)</sup>
   - Open BETA test on 30.11.2004.<sup><a id="cite2"></a>[[2]](#ref2)</sup>
@@ -39,6 +37,8 @@
   - 'Open Service' launch (Grand Opening) on 18.01.2012.<sup><a id="cite310"></a>[[310]](#ref310), <a id="cite311"></a>[[311]](#ref311)</sup>
 
 - For **Silkroad Online Private Server (pSRO)** history use: **http://elitepvpers.com/**
+
+- **Silkroad Online (SRO)** in-game map locations in real life: **https://drawonamap.com/m/fvZ1y8WI** 
 
 # **AUTHOR**
 Created and compiled by **Demiurgs**
