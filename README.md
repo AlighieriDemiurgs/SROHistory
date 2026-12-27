@@ -13,8 +13,9 @@
   - Open BETA test on 30.11.2004.<sup><a id="cite2"></a>[[2]](#ref2)</sup>
   - 'Open Service' launch (Grand Opening) in early 2005.
 
-- For **Chinese Silkroad Online (cSRO)** history use: **http://www.srocn.com** 
-  - 'Open Service' launch (Grand Opening) in 2005.
+- For **Chinese Silkroad Online (cSRO)** history use: **http://www.srocn.com**
+  - Open BETA test on 30.09.2005.<sup><a id="cite312"></a>[[312]](#ref312), <a id="cite313"></a>[[313]](#ref313)</sup>
+  - 'Open Service' launch (Grand Opening) on 24.03.2006.<sup><a id="cite314"></a>[[314]](#ref314)</sup>
 
 - For **Taiwanese Silkroad Online (twSRO)** history use: **http://www.sro.com.tw**
   - 'Open Service' launch (Grand Opening) in 2005.
@@ -2973,5 +2974,11 @@ Created and compiled by **Demiurgs**
 311. <a id="ref311"></a>[^](#cite311) https://www.mmoreviews.com/joymax-has-announced-the-launch-of-their-new-title-silkroad-r
 
 - Wayback Machine - Internet Archive: https://web.archive.org/web/20261227202745/https://www.mmoreviews.com/joymax-has-announced-the-launch-of-their-new-title-silkroad-r/
+
+312. <a id="ref312"></a>[^](#cite312) https://web.archive.org/web/20051201162603/http://www.srocn.com/news/hot/0830093542121.htm
+
+313. <a id="ref313"></a>[^](#cite313) https://web.archive.org/web/20051202211326/http://www.srocn.com/news/hot/0929153615762.htm
+
+314. <a id="ref314"></a>[^](#cite314) https://web.archive.org/web/20060411043425/http://www.srocn.com/news/hot/0322151000145.htm
 
 [⬆ Back to Top](#references)
